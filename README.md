@@ -1,66 +1,105 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" height="30px" width="30px"> I'm Sebastian Bednarz</h1>
+<h3 align="center">Gameplay Developer in Unreal Engine / C++</h3>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=DZIKU77">
+    <img src="https://komarev.com/ghpvc/?username=DZIKU77&label=Profile%20views&color=00FFFF&style=flat-square" alt="DZIKU77's profile views" />
+  </a>
+</p>
+
+<img src="https://i.pinimg.com/originals/e2/9c/75/e29c75880a73d8a049c09ceca6eaa666.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- Hey, I’m Sebastian—a gameplay-focused C++ and Unreal Engine programmer from Poland. I enjoy building responsive game mechanics, clean modular architectures, and practical tools that actually feel good to play and maintain. When I’m not working on Unreal systems, I experiment with lighter engines, front-end interfaces, and quick team builds. Currently open to 4-week programming internships and collaborative gamedev projects.
+
+
+## 🧠 My Focus Areas
+- C++ Gameplay Architecture
+- Unreal Engine Systems
+- Combat & Weapon Mechanics
+- Component-Based Design
+- Memory & Low-Level C++ Fundamentals
+- Rapid Prototyping & Team Collaboration
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/DZIKU77">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DZIKU77&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="DZIKU77's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=DZIKU77&theme=dark&hide_border=true&cache_seconds=86400" alt="DZIKU77's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=DZIKU77&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Sebastian Bednarz's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=DZIKU77&theme=dark&radius=10" alt="DZIKU77's Activity Graph" />
+</p>
+<p align="center">
+  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
+</p>
+
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
+
+</p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/DZIKU77">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DZIKU77&langs_count=8&layout=compact&theme=dark&border_radius=10" alt="Top Languages" />
+  </a>
+</p>
+
+![Top language](https://stats.pphat.top/languages?username=DZIKU77)
+<br/>
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/sebastian-bednarz-09aa74391/">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/48530240184">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@%C3%90Z%C3%8F%C4%B6%C5%B2">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:sebed1234@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>
+</p>
+
+## 💬 Quote
+> Do not be sorry. Be better.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
+
 <div align="center">
-
-<!-- GŁÓWNY BANER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090b,45:5c0606,100:b8860b&height=190§ion=header&text=SEBASTIAN%20BEDNARZ&fontSize=44&fontColor=f5d061&fontAlignY=35&desc=C%2B%2B%20Gameplay%20Programmer%20%7C%20Unreal%20Engine%20%7C%20Game%20Systems&descSize=15&descColor=e4e4e7&descAlignY=66" width="100%" />
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=f5d061)]([LINK_DO_PORTFOLIO])
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-5c0606?style=for-the-badge&logo=linkedin&logoColor=ffffff)]([LINK_DO_LINKEDIN])
-[![Email](https://img.shields.io/badge/EMAIL-18181b?style=for-the-badge&logo=protonmail&logoColor=f5d061)](mailto:[TWOJ_EMAIL])
-
-</div>
-
----
-
-### ⚡ O mnie / About
-
-Piszę systemy gameplayowe w **C++ pod Unreal Engine** — interesuje mnie to, co dzieje się „pod maską”: architektura komponentów, feel strzelania i ruchu, logika rozgrywki oraz czysty, przewidywalny kod zamiast bezmyślnego kopiowania gotowców.
-
-* 🎮 Aktualnie rozwijam **No Gods Ahead** (FPS 3D w Unreal Engine / C++) jako Gameplay Programmer.
-* 🧪 W piaskownicy `UE_Mechanics_sandbox` składam modularne systemy (zdrowie/obrażenia, ekwipunek, obsługa broni).
-* 🛠️ Poza głównym kierunkiem lubię przetestować lżejsze silniki i narzędzia (np. Godot, Raylib) oraz zrobić coś na game jamie czy hackathonie.
-* 🎯 Szukam **4-tygodniowych praktyk zawodowych** w środowisku, gdzie liczy się kod, praktyka i konkretne mechaniki.
-
-<!-- OPCJONALNY BANER / GIF Z TWOJEGO PROJEKTU (podmień ścieżkę na swój obrazek lub GIF z repo) -->
-<div align="center">
-  <br>
-  <img src="[LINK_DO_GIFA_LUB_SCREENSHOTU_Z_GRY]" alt="Gameplay / Engine Showcase" width="85%" />
-  <br>
-  <sub><sub><i>Podgląd mechaniki / prototypu z Unreal Engine (podmień link na własny GIF lub screen z gry)</i></sub></sub>
-</div>
-
----
-
-### 🧩 Czym się bawię na co dzień
-
-| Obszar | Narzędzia i języki |
-| :--- | :--- |
-| **Gamedev & Core** | `C++` `Unreal Engine` `Godot / GDScript` `Raylib` |
-| **Web (front / interfejsy)** | `HTML5` `CSS3` `JavaScript` `React` `Tailwind CSS` |
-| **Środowisko & workflow** | `JetBrains Rider` `Visual Studio` `VS Code` `Git` `GitHub` |
-
----
-
-### 🔥 Wybrane projekty
-
-> Kliknij w projekt, żeby zobaczyć kod, strukturę albo krótki pokaz działania.
-
-* **No Gods Ahead (3D FPS)** — projekt zespołowy w **Unreal Engine + C++**. Odpowiadam za logikę gameplayu, mechaniki rozgrywki i modularne systemy w kodzie. → `[LINK_DO_REPO_NO_GODS_AHEAD]`
-* **UE Mechanics Sandbox** — poligon doświadczalny w **C++ / Unreal Engine**: niezależne komponenty (zdrowie, ekwipunek, broń, interakcje) zaprojektowane tak, żeby łatwo je wpinać w kolejne prototypy. → `[LINK_DO_REPO_SANDBOX]`
-* **Learn_CPP** — fundamenty języka i niskopoziomowe ćwiczenia (wskaźniki, pamięć, struktury, wzorce) robione po swojemu, żeby dobrze rozumieć, jak działa kod. → `[LINK_DO_REPO_LEARN_CPP]`
-* **3D Cybersecurity Escape Room** — gra logiczno-quizowa w **Godot (GDScript)** zrobiona w zespole na szkolny projekt i konkurs. → `[LINK_DO_REPO_GODOT]`
-
----
-
-### 🖤 Statystyki i vibe
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[TWOJ_LOGIN_GITHUB]&show_icons=true&theme=radical&bg_color=09090b&title_color=f5d061&icon_color=ef4444&text_color=d4d4d8&border_color=450a0a" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[TWOJ_LOGIN_GITHUB]&layout=compact&theme=radical&bg_color=09090b&title_color=f5d061&text_color=d4d4d8&border_color=450a0a" height="160" />
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8860b,55:5c0606,100:09090b&height=95§ion=footer" width="100%" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
