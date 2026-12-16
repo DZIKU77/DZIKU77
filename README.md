@@ -7,8 +7,6 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/e2/9c/75/e29c75880a73d8a049c09ceca6eaa666.gif" alt="Banner" width="100%" />
-
 ## 📌 About Me
 - Hey, I’m Sebastian—a gameplay-focused C++ and Unreal Engine programmer from Poland. I enjoy building responsive game mechanics, clean modular architectures, and practical tools that actually feel good to play and maintain. When I’m not working on Unreal systems, I experiment with lighter engines, front-end interfaces, and quick team builds. Currently open to 4-week programming internships and collaborative gamedev projects.
 
